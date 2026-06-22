@@ -1,0 +1,13 @@
+Month,Product,Region,Quantity,Price
+Jan,Laptop,North,10,50000
+Jan,Phone,South,20,20000
+Feb,Laptop,East,8,50000
+Feb,Tablet,West,15,15000
+Mar,Phone,North,25,20000
+Mar,Laptop,South,12,50000
+Apr,Tablet,East,18,15000
+Apr,Phone,West,30,20000
+May,Laptop,North,14,50000
+May,Tablet,South,20,15000
+Jun,Phone,East,35,20000
+Jun,Laptop,West,10,50000
